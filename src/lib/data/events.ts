@@ -15,6 +15,41 @@ export type EventItem = {
 
 export const events: EventItem[] = [
   {
+    slug: "rektor-ziyareti-2026",
+    title: "Rektörümüz Prof. Dr. İsmail Bakan ile Görüşme",
+    date: "2026-12-10",
+    dateLabel: "10 Aralık 2026",
+    status: "past",
+    location: "Rektörlük Makamı, İstiklal Bilim ve Teknoloji Üniversitesi",
+    summary:
+      "Yönetim Kurulumuz ve danışman hocamız Dr. Öğr. Üyesi Muhammed Ali Koşan, Rektörümüz Prof. Dr. İsmail Bakan'ı makamında ziyaret ederek bu dönemki çalışmalarımızı paylaştı.",
+    body: [
+      "Yönetim Kurulumuz, danışman hocamız Dr. Öğr. Üyesi Muhammed Ali Koşan ile birlikte İstiklal Bilim ve Teknoloji Üniversitesi Rektörü Prof. Dr. İsmail Bakan'ı makamında ziyaret etti.",
+      "Görüşmede topluluğumuzun bu dönem planladığı çalışmaları paylaştık. Düzenleyeceğimiz Yapay Zeka Entegrasyon Günleri'nin açılış konuşmasını yapmaları için Rektörümüzü davet ettik ve davetimizi kabul ettiler.",
+      "Beş gün sürecek etkinlikte yapay zekanın temel kavramlarından yazılıma, savunma ve havacılıktan oyun ve medya üretimine kadar farklı alanlardaki yerini konuşacağız. Etkinlikte AIdeathon fikir yarışması ve Mini-Hackathon da olacak.",
+      "Öğrenci topluluğumuza verdikleri destek için Rektörümüze teşekkür ederiz.",
+    ],
+    images: [
+      {
+        src: "/images/rektor-ziyareti/rektor-ziyareti-1.jpg",
+        alt: "Rektör Prof. Dr. İsmail Bakan'ın makamında topluluk yönetimi ve danışman hocamızla görüşme",
+      },
+      {
+        src: "/images/rektor-ziyareti/rektor-ziyareti-2.jpg",
+        alt: "Rektörlük makamında AIDATA yönetim kurulu üyeleri ve danışman hocamız",
+      },
+      {
+        src: "/images/rektor-ziyareti/rektor-ziyareti-3.jpg",
+        alt: "Rektör makamında masa etrafında yapılan görüşme",
+      },
+      {
+        src: "/images/rektor-ziyareti/rektor-ziyareti-4.jpg",
+        alt: "Rektörümüzle Yapay Zeka Entegrasyon Günleri planlarının paylaşıldığı görüşme",
+      },
+    ],
+    tags: ["Ziyaret", "Rektörlük", "Yapay Zeka Entegrasyon Günleri"],
+  },
+  {
     slug: "saglik-bilimleri-semineri",
     title: "Sağlık Bilimleri ve Akademide Yapay Zeka Kullanımı",
     date: "2026-04-20",
