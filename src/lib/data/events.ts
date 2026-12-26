@@ -15,6 +15,50 @@ export type EventItem = {
 
 export const events: EventItem[] = [
   {
+    slug: "dijital-farkindalik-semineri",
+    title: "Yapay Zeka ve Veri Çağında Dijital Farkındalık",
+    date: "2026-12-24",
+    dateLabel: "24 Aralık 2026",
+    status: "past",
+    location: "Konferans Salonu, İstiklal Bilim ve Teknoloji Üniversitesi",
+    participants: 40,
+    summary:
+      "Yapay zekâ ile üretilen sahte ses ve görüntüleri, oltalama girişimlerini ve dijital ayak izimizi konuştuğumuz; gördüğümüz içeriği nasıl doğrulayacağımızı uygulamalı örneklerle ele aldığımız seminer.",
+    body: [
+      "24 Aralık 2026'da Konferans Salonu'nda düzenlediğimiz seminerde, yapay zekâ ve veri çağında karşılaştığımız riskleri ve bunlara karşı neler yapabileceğimizi konuştuk.",
+      "Seminerde dijital ayak izinin nasıl oluştuğunu, paylaştığımız verilerin bir araya getirildiğinde neler ortaya çıkarabileceğini ve yapay zekâ modellerinin nasıl çalıştığını ele aldık. Ses klonlama, deepfake görüntüler, yapay zekâ destekli oltalama e-postaları ve sahte yatırım reklamları gibi güncel tehditleri gerçek örnekler üzerinden inceledik. Katılımcılarla birlikte canlı gösterimler yaparak sahte içerikleri ayırt etmeyi denedik.",
+      "Bilgi kirliliğine karşı SIFT yöntemini (Dur, kaynağı araştır, daha iyi haber kaynağı bul, orijinaline ulaş) ve içerik kimlik bilgilerini (C2PA) tanıttık. Son olarak KVKK, Avrupa Birliği Yapay Zekâ Yasası ve Türkiye'deki güncel düzenlemelere değinip günlük hayatta kullanılabilecek bir kontrol listesiyle semineri tamamladık.",
+      "Etkinliğe katılan 40 kişiye katılım belgesi e-posta ile gönderildi.",
+    ],
+    images: [
+      {
+        src: "/images/dijital-farkindalik-semineri/dijital-farkindalik-semineri-1.jpg",
+        alt: "Konferans Salonu'nda seminer sunumu sırasında dolu salon",
+      },
+      {
+        src: "/images/dijital-farkindalik-semineri/dijital-farkindalik-semineri-2.jpg",
+        alt: "Salonun ön sırasında sunum yapan konuşmacı ve dinleyiciler",
+      },
+      {
+        src: "/images/dijital-farkindalik-semineri/dijital-farkindalik-semineri-3.jpg",
+        alt: "Kırmızı koltuklu salonda seminere katılan öğrenciler",
+      },
+      {
+        src: "/images/dijital-farkindalik-semineri/dijital-farkindalik-semineri-4.jpg",
+        alt: "Mikrofonla konuşan sunucu ve dinleyiciler",
+      },
+      {
+        src: "/images/dijital-farkindalik-semineri/dijital-farkindalik-semineri-5.jpg",
+        alt: "Klonlanmış ses vakasını anlatan sunum ekranı ve konuşmacı",
+      },
+      {
+        src: "/images/dijital-farkindalik-semineri/dijital-farkindalik-semineri-6.jpg",
+        alt: "Seminere katılan öğrencilerle topluluk grubu fotoğrafı",
+      },
+    ],
+    tags: ["Dijital Farkındalık", "Yapay Zekâ", "Siber Güvenlik", "Veri Gizliliği", "Seminer"],
+  },
+  {
     slug: "rektor-ziyareti-2026",
     title: "Rektörümüz Prof. Dr. İsmail Bakan ile Görüşme",
     date: "2026-12-10",
