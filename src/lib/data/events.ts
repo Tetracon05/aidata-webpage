@@ -28,7 +28,7 @@ export const events: EventItem[] = [
       "24 Aralık 2026'da Konferans Salonu'nda düzenlediğimiz seminerde, yapay zekâ ve veri çağında karşılaştığımız riskleri ve bunlara karşı neler yapabileceğimizi konuştuk.",
       "Seminerde dijital ayak izinin nasıl oluştuğunu, paylaştığımız verilerin bir araya getirildiğinde neler ortaya çıkarabileceğini ve yapay zekâ modellerinin nasıl çalıştığını ele aldık. Ses klonlama, deepfake görüntüler, yapay zekâ destekli oltalama e-postaları ve sahte yatırım reklamları gibi güncel tehditleri gerçek örnekler üzerinden inceledik. Katılımcılarla birlikte canlı gösterimler yaparak sahte içerikleri ayırt etmeyi denedik.",
       "Bilgi kirliliğine karşı SIFT yöntemini (Dur, kaynağı araştır, daha iyi haber kaynağı bul, orijinaline ulaş) ve içerik kimlik bilgilerini (C2PA) tanıttık. Son olarak KVKK, Avrupa Birliği Yapay Zekâ Yasası ve Türkiye'deki güncel düzenlemelere değinip günlük hayatta kullanılabilecek bir kontrol listesiyle semineri tamamladık.",
-      "Etkinliğe katılan 40 kişiye katılım belgesi e-posta ile gönderildi.",
+      "Seminerin konuşmacısı Oğuz Karagöz'dü. Etkinliğe katılan 40 kişiye katılım belgesi e-posta ile gönderildi.",
     ],
     images: [
       {
